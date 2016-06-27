@@ -36,7 +36,8 @@ class Singleton(type):
     #Overriding __call__ if called with these parameters (cls, *args, **kwargs)
     def __call__(cls, *args, **kwargs):
          if cls not in cls._instances:
-             cls._instances[cls] = super(Singleton,cls)__call__(*args, **kwargs)#use python3 super if ==python3
+             cls._instances[cls] = super(Singleton,cls)__call__(*args, **kwargs)
+             #use python3 super if ==python3
              cls.x = 5
         return cls._instances[cls]
 
