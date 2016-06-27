@@ -4,4 +4,4 @@
 
 [[TypeClass/Metaclasses|Metaclasses]]
 
-[[Factorys|Factorys]]
+[[Factories|Factories]]
