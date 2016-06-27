@@ -1,2 +1,3 @@
 [[Singletons|Singletons]]
+
 [[Decorators|Decorators]]
