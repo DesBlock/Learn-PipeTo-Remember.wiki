@@ -10,4 +10,9 @@ def singleton(myClass):
             instances[myClass] = myClass(*args, **kwargs)
         return instances[myClass]
     return getInstance
+
+@singleton
+class TestClass(object)
+    pass
+x = TestClass()
 ```
