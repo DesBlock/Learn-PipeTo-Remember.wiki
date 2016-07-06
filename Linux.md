@@ -1,3 +1,4 @@
+- [[Understanding The Command LIne|CommandLine]]
 - [[File Sctructure|FileStructure]]
 - [[Navigation/Basic File Management|Nav/FileMgmt]]
 - [[Basic Commands|BasicCommands]]
