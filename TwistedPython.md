@@ -1,5 +1,5 @@
 ####References:
-- [KrongTutorial](http://krondo.com/an-introduction-to-asynchronous-programming-and-twisted/) (Extremely long but fantastic introduction to both socket programming and asynchronous programming. *** Keep in mind the tutorial is from 2009 ***)
+- [KrongTutorial](http://krondo.com/an-introduction-to-asynchronous-programming-and-twisted/) (Extremely long but fantastic introduction to both socket programming and asynchronous programming. ***Keep in mind the tutorial is from 2009***)
 
 ####Overview:
 
