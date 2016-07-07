@@ -10,19 +10,32 @@
 ![LinuxFileSystem](http://www.blackmoreops.com/wp-content/uploads/2015/06/Linux-file-system-hierarchy-v2.0-2480px-blackMORE-Ops.png)
 
 ####Main Branches:
-/: The root directory,usually refered to as "root", top of the filesystem no matter what.
-/bin : Contains the binaries (programs) thaat must be installed for the system to boot and run
+
+***/:*** The root directory,usually refered to as "root", top of the filesystem no matter what.
+
+***/bin:*** Contains the binaries (programs) thaat must be installed for the system to boot and run
   -Interesting Files:
        - 
-/boot
-/dev
-/etc
-/home
-/lib
-/media
-/mnt
-/opt
-/proc
-/root
-/sbin
+***/boot:***
+
+***/dev:***
+
+***/etc:***
+
+***/home:***
+
+***/lib:***
+
+***/media:***
+
+***/mnt:***
+
+***/opt:***
+
+***/proc:***
+
+***/root:***
+
+***/sbin:***
+
 ####Path Variables:
