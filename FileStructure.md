@@ -11,9 +11,9 @@
 
 ####Main Branches:
 
-***/:*** The root directory,usually refered to as "root", top of the filesystem no matter what.
+***/:*** The root directory,usually referred to as "root", top of the filesystem no matter what.
 
-***/bin:*** Contains the binaries (programs) thaat must be installed for the system to boot and run
+***/bin:*** Contains the binaries (programs) that must be installed for the system to boot and run
   -Interesting Files:
        - 
 ***/boot:***
