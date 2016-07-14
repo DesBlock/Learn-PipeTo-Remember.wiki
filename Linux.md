@@ -1,4 +1,4 @@
-- [[File Sctructure|FileStructure]]
+- [[File Structure|FileStructure]]
 - [[Navigation/Basic File Management|Nav/FileMgmt]]
 - [[Basic Commands|BasicCommands]]
 - [[Advanced|Advanced]]
